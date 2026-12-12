@@ -1,0 +1,1 @@
+https://github.com/AwoogaMaster/slozhno-sosredotochitsya-ad.git
